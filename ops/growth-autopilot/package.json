@@ -42,7 +42,7 @@
   "packageManager": "pnpm@9.0.0",
   "dependencies": {
     "@autopilot/contracts": "file:../autopilot-suite/packages/contracts",
-    "zod": "^3.23.8",
+    "zod": "^4.6.6",
     "commander": "^12.1.0",
     "cheerio": "^1.0.0-rc.12",
     "glob": "^11.0.0",
@@ -55,7 +55,7 @@
     "eslint": "^8.57.0",
     "tsx": "^4.15.0",
     "typescript": "^5.4.5",
-    "vitest": "^1.6.0",
+    "vitest": "^4.1.11",
     "@vitest/coverage-v8": "^1.6.0"
   }
 }
